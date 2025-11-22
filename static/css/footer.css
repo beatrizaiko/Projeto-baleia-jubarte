@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f9ff;
+  color: #023e8a;
+}
+
+.footer {
+  background-color: rgba(2, 62, 138, 0.6);
+  color: #fff;
+  padding: 20px 15px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.footer a {
+  color: #fbfbfb;
+  text-decoration: none;
+  margin: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.3s ease;
+  pointer-events: none;
+}
+
+.footer a:hover,
+.footer a:focus {
+  outline: none;
+}
+
+.footer a .fa-icon {
+  font-size: 1.2rem;
+  margin-right: 6px;
+}
+
+.footer p {
+  margin: 8px 0 0;
+  font-weight: 500;
+  color: #ffffff;
+}

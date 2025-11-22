@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: #f5f9fa;
+  color: #1a1a1a;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 960px;
+  margin: 120px auto 60px auto;
+  padding: 0 1rem;
+  flex-grow: 1;
+}
+
+.educacao-page h1,
+.educacao-page h2 {
+  font-family: 'Poppins', sans-serif;
+  color: #0b3d91;
+  margin-bottom: 1rem;
+}
+
+.educacao-page h1 {
+  font-size: 2.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.educacao-page h2 {
+  font-size: 2rem;
+  border-bottom: 3px solid #0b3d91;
+  padding-bottom: 0.4rem;
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.educacao-page p {
+  margin-bottom: 1.25rem;
+  font-size: 1.1rem;
+  color: #333;
+  text-align: justify;
+}
+
+.educacao-page ul {
+  margin-left: 1.2rem;
+  margin-bottom: 1.25rem;
+  color: #333;
+}
+
+.educacao-page li {
+  margin-bottom: 0.6rem;
+  font-size: 1.1rem;
+}
+
+.educacao-page a {
+  color: #0b3d91;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.educacao-page a:hover,
+.educacao-page a:focus {
+  text-decoration: underline;
+  outline: none;
+}
+
+.educacao-page blockquote {
+  border-left: 4px solid #0b3d91;
+  padding-left: 1rem;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+  color: #444;
+  background: #e8f0fe;
+  border-radius: 6px;
+}
+
+.educacao-page blockquote footer {
+  margin-top: 0.5rem;
+  font-style: normal;
+  font-weight: 700;
+  color: #0b3d91;
+}
+
+.educacao-page figure {
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 0.1);
+  cursor: pointer;
+}
+
+.educacao-page figure img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.educacao-page figure:hover img {
+  transform: scale(1.05);
+}
+
+.educacao-page figcaption {
+  padding: 0.6rem 0.8rem;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #555;
+  background: #f0f4f8;
+}
+
+
+.img-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: zoom-out;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 2000;
+}
+
+.img-modal.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.img-modal img {
+  max-width: 90vw;
+  max-height: 90vh;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.7);
+  cursor: default;
+  transition: transform 0.3s ease;
+}
+
+.img-modal img:active {
+  transform: scale(0.98);
+}

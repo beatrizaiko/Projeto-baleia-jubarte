@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  width: 100%;
+  height: 70px;
+  background: rgba(2, 62, 138, 0.6);
+  backdrop-filter: blur(10px);
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  overflow: visible;
+}
+
+.container-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  height: 100%;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  gap: 50px; 
+}
+
+
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 60px;
+  height: auto;
+  position: relative;
+  z-index: 1010;
+}
+
+.logo a.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo a.logo-link img {
+  height: 50px;
+  margin-right: 10px;
+}
+
+.logo a.logo-link h1,
+.logo a.logo-link span {
+  margin: 0;
+}
+
+
+.logo-texto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logo-texto h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: white;
+  margin: 0;
+}
+
+.logo-texto span {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 400;
+  color: #caf0f8;
+  margin: 0;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.menu > li {
+  position: relative;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  transition: 0.3s;
+  padding: 8px 10px;
+  display: inline-block;
+}
+
+.menu a:hover {
+  color: #90e0ef;
+  text-shadow: 0 0 10px rgba(144, 224, 239, 0.8);
+}
+
+.submenu {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #013a63;
+  list-style: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  min-width: 220px;
+  flex-direction: column;
+  padding: 5px 0;
+  transition: opacity 0.3s ease;
+}
+
+.submenu li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.submenu li:last-child {
+  border-bottom: none;
+}
+
+.submenu li a {
+  padding: 10px 15px;
+  display: block;
+  color: white;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.submenu li a:hover {
+  background: #0077b6;
+}
+
+.dropdown:hover .submenu {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.btn-apoie {
+  background: #00b4d8;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-apoie:hover {
+  background: #0096c7;
+  color: white;
+}

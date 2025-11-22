@@ -1,0 +1,42 @@
+[
+  {
+    "nome": "Beatriz Aiko Okuizumi",
+    "email": "biaaiko@hotmail.com",
+    "valor": 10,
+    "tipo": "parceria",
+    "mensagem": "",
+    "data": "23/10/2025, 12:23:33"
+  },
+  {
+    "nome": "Beatriz Aiko Okuizumi",
+    "email": "biaaiko@hotmail.com",
+    "valor": 200,
+    "tipo": "doacao",
+    "mensagem": "oi",
+    "data": "29/10/2025, 20:29:47"
+  },
+  {
+    "nome": "tgyg7yh",
+    "email": "uihyguy@hotmail.com",
+    "valor": 50,
+    "tipo": "doacao",
+    "mensagem": "khytfyt",
+    "data": "29/10/2025, 20:51:52"
+  },
+  {
+    "nome": "Beatriz",
+    "email": "bia@hotmail.com",
+    "valor": 20,
+    "tipo": "doacao",
+    "mensagem": "teste",
+    "data": "13/11/2025, 23:33:31"
+  },
+  {
+    "nome": "Beatriz",
+    "email": "bia@hotmail.com",
+    "valor": 20,
+    "tipo": "doacao",
+    "mensagem": "teste",
+    "data": "13/11/2025, 23:36:20"
+  }
+]

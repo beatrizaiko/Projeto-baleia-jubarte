@@ -1,0 +1,72 @@
+main.diagramas {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: center;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: #fafafa;
+  color: #222;
+}
+
+main.diagramas h1 {
+  margin-top: 1.5rem;
+  color: #004466;
+  font-size: 2.3rem;
+}
+
+main.diagramas h2 {
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 0.4rem;
+  margin-top: 3rem;
+  font-size: 1.6rem;
+  color: #00334d;
+}
+
+main.diagramas section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem 1rem 2rem;
+  margin: 2rem 0;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+main.diagramas img {
+  display: block;
+  max-width: 95%;
+  border-radius: 8px;
+  margin: 20px auto;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+main.diagramas img:hover {
+  transform: scale(1.05);
+}
+
+main.diagramas figure {
+  margin: 30px 0;
+}
+
+main.diagramas figcaption {
+  color: #444;
+  font-size: 0.9rem;
+  margin-top: 6px;
+  font-style: italic;
+}
+
+main.diagramas .botao-voltar {
+  display: inline-block;
+  background-color: #0d47a1;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.3rem;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  margin-top: 1.5rem;
+}
+
+main.diagramas .botao-voltar:hover {
+  background-color: #1266e2;
+}

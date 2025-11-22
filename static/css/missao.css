@@ -1,0 +1,41 @@
+.container {
+  max-width: 900px;
+  margin: 120px auto 60px auto;
+  padding: 30px 25px;
+  background: #f9f9f9;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+}
+
+.missao-visao-valores .box {
+  margin-bottom: 35px;
+}
+
+.missao-visao-valores h2 {
+  font-size: 2em;
+  border-bottom: 3px solid #4a90e2;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+  color: #004080;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.missao-visao-valores p,
+.missao-visao-valores ul {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #333;
+}
+
+.missao-visao-valores ul {
+  list-style-type: disc;
+  padding-left: 22px;
+}
+
+.missao-visao-valores ul li {
+  margin-bottom: 9px;
+}

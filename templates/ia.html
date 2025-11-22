@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sistema IA para Avaliação | Guardião das Jubartes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/static/css/ia.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="/static/js/ia.js" defer></script>
+  <style>
+    .campo-invalido { border-color: #b00 !important; background: #fbeaea; }
+    #resultado { margin-top:20px; min-height:48px; font-size:1.15em; }
+    #ia-loading { color:#007bff; font-size:1.05em; margin-right:8px; }
+    .resultado-section { margin-top:48px; }
+    #graficoNotas { display: none; margin-top:24px; }
+  </style>
+</head>
+<body>
+  <div id="header-container"></div>
+  <main class="container">
+    <h1><i class="fa-solid fa-brain"></i> Avaliação de Propostas Ambientais com IA</h1>
+
+    <section class="form-section">
+      <h2>📄 Enviar Proposta Ambiental</h2>
+      <form id="formProposta" autocomplete="off">
+        <label for="titulo">Título da Proposta:</label>
+        <input id="titulo" type="text" required placeholder="Ex: Monitoramento das Jubartes com IA" />
+
+        <label for="resumo">Resumo:</label>
+        <textarea id="resumo" required placeholder="Descreva o objetivo principal do projeto."></textarea>
+
+        <label for="valor">Valor solicitado (R$):</label>
+        <input id="valor" type="number" required placeholder="Ex: 5000000" />
+        <small>Informe o valor total estimado, sem pontos ou vírgulas.</small>
+
+        <label for="duracao">Duração (anos):</label>
+        <input id="duracao" type="number" required placeholder="Ex: 2, 5, 10..." />
+
+        <label for="metodologia">Metodologia do Projeto:</label>
+        <textarea id="metodologia" required placeholder="Explique as principais etapas práticas e uso da tecnologia."></textarea>
+        <small>Descreva as etapas principais, tecnologias e métodos a serem utilizados.</small>
+
+        <label for="indicadores">Indicadores Ambientais:</label>
+        <textarea id="indicadores" required placeholder="Ex: qualidade da água, população de baleias, taxa de reprodução anual"></textarea>
+        <small>Liste indicadores que demonstram sucesso do projeto.</small>
+
+        <label for="documentos">Documentos de Referência:</label>
+        <input type="file" id="documentos" name="documentos" accept=".pdf" multiple>
+        <small>Anexe arquivos em PDF. Você pode selecionar mais de um.</small>
+        <div id="erro-documento" style="color: #b00; font-weight: bold; margin-bottom: 10px;"></div>
+
+        <div class="checkboxes" style="margin-top:12px">
+          <label><input id="usaIA" type="checkbox" checked /> Uso de IA</label>
+          <label><input id="comunidade" type="checkbox" checked /> Participação Comunitária</label>
+        </div>
+
+        <div class="buttons" style="margin: 18px 0;">
+          <button type="button" class="btn local" onclick="avaliarLocal()">Avaliar com IA Local</button>
+          <button type="button" class="btn perplexity" onclick="avaliarGPT()">Avaliar com IA Perplexity</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="resultado-section">
+      <h2>📊 Resultado da Avaliação</h2>
+      <div id="resultado" class="resultado-bloco">Aguardando análise...</div>
+      <canvas id="graficoNotas" width="320" height="320"></canvas>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+  <script src="/static/js/header.js"></script>
+  <script src="/static/js/footer.js"></script>
+</body>
+</html>

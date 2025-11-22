@@ -1,0 +1,85 @@
+.container {
+  margin: 100px auto 40px auto;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 40px 20px;
+  border-radius: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+}
+
+.historia h1 {
+  font-size: 2em;
+  border-bottom: 3px solid #4a90e2;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+  color: #004080;
+}
+
+.historia p {
+  font-size: 1.1em;
+  line-height: 1.8;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.imagem-direita {
+  float: right;
+  width: 300px;
+  margin: 10px 0 20px 30px;
+  text-align: center;
+}
+
+.imagem-direita img.imagem-jubarte {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.legenda {
+  color: #666;
+  font-style: italic;
+  margin-top: 6px;
+  user-select: none;
+}
+
+.historia strong {
+  font-weight: bold;
+  color: inherit;
+}
+
+.historia em {
+  font-style: italic;
+  color: inherit;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 15px;
+    margin-top: 80px;
+  }
+
+  .historia h1 {
+    font-size: 2em;
+  }
+
+  .historia p {
+    font-size: 1em;
+  }
+
+  .imagem-direita {
+    float: none;
+    width: 100%;
+    margin: 30px auto;
+  }
+
+  .imagem-direita img.imagem-jubarte {
+    max-width: 100%;
+  }
+
+  .legenda {
+    text-align: center;
+  }
+}

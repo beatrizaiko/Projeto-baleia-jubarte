@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: #f5f9fa;
+  color: #1a1a1a;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 960px;
+  margin: 120px auto 60px auto;
+  padding: 0 1rem;
+  flex-grow: 1;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  color: #0b3d91;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 3px solid #0b3d91;
+  padding-bottom: 0.4rem;
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+}
+
+p {
+  margin-bottom: 1.25rem;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.fa-solid {
+  color: #0b3d91;
+}
+
+.intro p {
+  font-size: 1.2rem;
+  max-width: 900px;
+  text-align: justify;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+
+.pesquisa {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 1.5rem 1.8rem;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 0.07);
+  margin-bottom: 2rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.pesquisa:hover {
+  box-shadow: 0 5px 20px rgb(11 61 145 / 0.2);
+}
+
+figure {
+  margin-top: 1rem;
+  text-align: center;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 0.1);
+}
+
+figure img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+
+
+figure:hover img {
+  transform: scale(1.05);
+}
+
+figcaption {
+  padding: 0.6rem 0.8rem;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #555;
+  background: #f0f4f8;
+}
+
+audio {
+  margin-top: 1rem;
+  width: 100%;
+  border-radius: 8px;
+  outline: none;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.15);
+  cursor: pointer;
+}
+
+.impacto p strong {
+  color: #0b3d91;
+  font-weight: 700;
+}

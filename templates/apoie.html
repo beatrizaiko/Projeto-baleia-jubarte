@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apoie o Projeto – Guardião das Jubartes</title>
+    <link rel="stylesheet" href="/static/css/apoie.css">
+</head>
+
+<body>
+    <div id="header-container"></div>
+
+    <main id="apoie-container" role="main">
+        <section class="apoie-section" aria-labelledby="titulo-apoio">
+            <h1 id="titulo-apoio">💙 Apoie o Projeto Guardião das Jubartes</h1>
+            <p>
+                Sua colaboração ajuda na conservação das baleias-jubarte e no fortalecimento das ações ambientais!
+            </p>
+
+            <form id="formApoio" role="form" aria-label="Formulário de apoio ao projeto">
+                <div class="campo">
+                    <label for="nome">Nome completo:</label>
+                    <input id="nome" name="nome" required aria-required="true" placeholder="Digite seu nome completo">
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail:</label>
+                    <input id="email" name="email" type="email" required aria-required="true" placeholder="seuemail@exemplo.com">
+                </div>
+
+                <div class="campo">
+                    <label for="valor">Valor de apoio (R$):</label>
+                    <input id="valor" name="valor" type="text" placeholder="Ex: R$ 50,00" inputmode="numeric" oninput="formatarMoeda(this)">
+                    <small>Mínimo: R$ 10,00</small>
+                </div>
+
+                <div class="campo">
+                    <label for="tipo">Tipo de apoio:</label>
+                    <select id="tipo" name="tipo" aria-required="true">
+                        <option value="doacao">Doação</option>
+                        <option value="voluntariado">Voluntariado</option>
+                        <option value="parceria">Parceria Institucional</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva uma mensagem (opcional)..."></textarea>
+                </div>
+
+                <button type="button" onclick="enviarApoio()">Enviar Apoio</button>
+            </form>
+
+            <div id="msg" role="alert"></div>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script src="/static/js/apoie.js"></script>
+    <script src="/static/js/footer.js"></script>
+    <script src="/static/js/header.js"></script>
+</body>
+</html>
